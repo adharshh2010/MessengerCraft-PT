@@ -1,3 +1,6 @@
+> [!WARNING]
+> NO LONGER WORKING ON THIS PROJECT CAUSE OF LACK OF TIME CAUSED BY STUDIES ~ Adharsh
+
 # MessengerCraft
 
 <div align="center">
